@@ -10,5 +10,7 @@ A useful tip is to right click on the right hand side and select 'This Frame'->'
 
 When done, make sure you have the latest code, and then issue a pull request so that your code can be pulled into the main branch.
 
+When you have completed one issue please remember to close the issue.
+
 Any help needed just let me know on tim@weberpafrica.com
 
